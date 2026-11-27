@@ -19,8 +19,8 @@ and I...
   &emsp;&emsp;
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=kototok903&layout=compact&hide_border=true&theme=rose_pine&bg_color=00000000">
-      <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=kototok903&layout=compact&hide_border=true&theme=graywhite&bg_color=00000000">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kototok903&layout=compact&hide_border=true&theme=rose_pine&bg_color=00000000">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kototok903&layout=compact&hide_border=true&theme=graywhite&bg_color=00000000">
     </picture>
   </a>
 </p>
