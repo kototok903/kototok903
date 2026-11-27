@@ -2,7 +2,7 @@
 
 and I...
 - am an Iowa State University student, class of 2028, major in Computer Science;
-- study CS for about 5 years;
+- study CS for about 6 years;
 - enjoy competitive programming and logic-heavy tasks;
 - love turning ideas into reality through programming!
 - like cats 🐈
